@@ -7,8 +7,6 @@
 G1B Tab Extension for Google Chrome
 ([view extension in chrome web store](https://chrome.google.com/webstore/detail/g1b/nnddcgoiijlgjmeeodhhbebcjlmgdnnh))
 
-![G1B Tab Screenshot](https://raw.githubusercontent.com/g1eb/g1b-tab/refs/heads/main/images/screenshot.jpg)
-
 Change your default "New Tab" page into a clean and aesthetically pleasing digital placeholder.
 
 Using the settings menu you can change the static background color of the page and add an optional image that appears in the bottom right corner. The animation of the letters floating up is not configurable as of right now and could be added to the settings in the future.
