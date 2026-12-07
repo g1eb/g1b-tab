@@ -1,5 +1,7 @@
 # G1B Tab
 
+[![G1B Tab: screenshot of the extension](social-preview.png)](https://chromewebstore.google.com/detail/g1b/nnddcgoiijlgjmeeodhhbebcjlmgdnnh)
+
 > **Clean and simple alternative to the default new tab page.**
 
 G1B Tab Extension for Google Chrome
